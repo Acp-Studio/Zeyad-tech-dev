@@ -7,7 +7,7 @@
 
 **Building applications. Exploring technologies. Turning ideas into code.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Zeyad--Adel--Omar-181717?style=for-the-badge&logo=github)](https://github.com/Zeyad-Adel-Omar)
+[![GitHub](https://img.shields.io/badge/GitHub-Zeyad--Adel--Omar-181717?style=for-the-badge&logo=github)](https://github.com/Zeyad-tech-dev)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:za8398866@gmail.com)
 
 </div>
@@ -164,11 +164,11 @@ I consider knowledge sharing an important part of learning because explaining a 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zeyad-Adel-Omar&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zeyad-tech-dev&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Adel-Omar&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-tech-dev&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Zeyad-Adel-Omar&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Zeyad-tech-dev&theme=tokyonight&hide_border=true)
 
 </div>
 
