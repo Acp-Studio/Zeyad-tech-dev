@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hello, I'm Zeyad Adel
+# 👋 Hello, I'm Zeyad 
 
 ### SOFTWARE DEVELOPER | PROGRAMMER | TECHNOLOGY ENTHUSIAST
 
