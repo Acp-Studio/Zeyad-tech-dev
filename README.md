@@ -168,7 +168,7 @@ I consider knowledge sharing an important part of learning because explaining a 
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-tech-dev&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Zeyad-tech-dev&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Zeyad-tech-dev&theme=tokyonight)
 
 </div>
 
