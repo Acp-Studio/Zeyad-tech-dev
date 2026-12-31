@@ -1,42 +1,56 @@
 
-# Hi, I'm Zeyad Adel 👋
+<div align="center">
 
-### Developer | Programmer | Technology Enthusiast
+# 👋 Hello, I'm Zeyad Adel Omar
 
-I'm Zeyad, a developer from Egypt interested in software development, programming, and building practical applications. I enjoy turning ideas into functional projects, exploring new technologies, and continuously improving my technical skills.
+### SOFTWARE DEVELOPER | PROGRAMMER | TECHNOLOGY ENTHUSIAST
 
-My main focus is software development with C++ and Python, while expanding my knowledge of web development and other technologies.
+**Building applications. Exploring technologies. Turning ideas into code.**
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-Zeyad--Adel--Omar-181717?style=for-the-badge&logo=github)](https://github.com/Zeyad-Adel-Omar)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:za8398866@gmail.com)
 
-## 👨‍💻 About Me
-
-- 💻 Interested in software development and application engineering.
-- 🌱 Continuously learning and exploring new technologies.
-- 🧠 Focused on programming logic, problem-solving, and OOP.
-- 🎯 Interested in building practical applications and independent projects.
-- 🎥 Creating programming-related content and sharing technical knowledge.
-- 🌍 Based in Egypt.
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+# 👨‍💻 ABOUT ME
 
-### Programming Languages
+I'm **Zeyad Adel Omar**, a software developer from Egypt with a strong interest in programming, application development, and modern technologies.
 
-- **C++** — Fundamentals, Object-Oriented Programming (OOP), classes, inheritance, and application logic.
-- **Python** — Desktop application development, automation, and external libraries.
-- **HTML & CSS** — Web structure, styling, and responsive interfaces.
-- **JavaScript** — Exploring interactive web development.
+My journey in programming started with exploring how software works and gradually developed into building practical applications and experimenting with different programming languages and development environments.
 
-### Frameworks & Libraries
+I primarily work with **C++ and Python**, focusing on application logic, object-oriented programming, graphical interfaces, and problem-solving. I also explore web development and modern frameworks to expand my development capabilities.
 
-- PySide6 — Desktop GUI development.
-- Cryptography — Encryption and security-related functionality.
-- SpeechRecognition & PyAudio — Speech recognition and microphone integration.
-- Pystray — System tray applications.
+I enjoy working on projects from the initial idea to implementation, understanding the technologies behind them, and improving their functionality and user experience.
 
-### Development Tools
+My approach to development is based on continuous learning, experimentation, and building real projects rather than focusing only on theoretical knowledge.
+
+---
+
+# 🛠️ TECHNICAL SKILLS
+
+## 💻 Programming Languages
+
+| Technology | Experience & Focus |
+|---|---|
+| C++ | Programming fundamentals, OOP, inheritance, classes, and application logic |
+| Python | Desktop applications, automation, libraries, and GUI development |
+| HTML5 | Web structure and semantic markup |
+| CSS3 | Styling, layouts, and responsive interfaces |
+| JavaScript | Learning interactive web development |
+
+## ⚙️ Frameworks & Libraries
+
+| Technology | Usage |
+|---|---|
+| PySide6 | Developing graphical desktop applications |
+| Cryptography | Encryption and security-related functionality |
+| SpeechRecognition | Speech recognition integration |
+| PyAudio | Audio input and microphone integration |
+| Pystray | System tray functionality |
+
+## 🔧 Development Tools
 
 - Visual Studio Code
 - Git & GitHub
@@ -44,7 +58,7 @@ My main focus is software development with C++ and Python, while expanding my kn
 - MinGW / MSYS2
 - Windows Development Environment
 
-### Creative & Content Tools
+## 🎨 Creative & Content Tools
 
 - Adobe Photoshop
 - Adobe Illustrator
@@ -53,58 +67,127 @@ My main focus is software development with C++ and Python, while expanding my kn
 
 ---
 
-## 🚀 Projects & Development
+# 🚀 DEVELOPMENT EXPERIENCE
 
-I enjoy developing applications that combine functionality, usability, and clean interfaces.
+## 🐍 Python Development
 
-### Desktop Applications
-- Python-based desktop applications.
-- Application dashboards and graphical interfaces.
-- Screen-time tracking and productivity tools.
-- Password management applications.
-- Speech recognition and microphone integration.
+I use Python to develop desktop applications and experiment with different libraries and software functionalities.
 
-### C++ Development
-- Object-oriented programming projects.
-- Banking and transaction simulations.
-- Management systems and data validation.
-- Inheritance-based applications.
-- Practical projects focused on programming logic.
+My experience includes:
 
-### Web Development
-- Personal portfolio development.
-- HTML, CSS, and JavaScript interfaces.
-- Exploring modern web technologies and interactive 3D experiences.
+- Building desktop applications with graphical user interfaces using PySide6.
+- Creating application dashboards and organizing interface components.
+- Developing productivity and screen-time tracking applications.
+- Working with encryption libraries and security-related functionality.
+- Integrating speech recognition and microphone input.
+- Implementing system tray functionality.
+- Managing external dependencies and application environments.
+
+## ⚡ C++ Development
+
+C++ is one of my main programming languages. I've worked with its fundamentals and explored Object-Oriented Programming concepts through practical projects.
+
+My experience includes:
+
+- Classes, objects, constructors, and encapsulation.
+- Inheritance and relationships between classes.
+- Conditional statements, loops, and functions.
+- Input validation and basic data management.
+- Developing management-system simulations.
+- Applying programming logic to practical scenarios.
+
+Some of my practice projects include banking systems, grade management, supermarket simulations, and vehicle-based inheritance projects.
+
+## 🌐 Web Development
+
+I'm also interested in creating modern websites and interactive digital experiences.
+
+My work and learning areas include:
+
+- Structuring websites using HTML.
+- Designing interfaces using CSS.
+- Exploring JavaScript for interactive functionality.
+- Developing personal portfolio websites.
+- Experimenting with React and Next.js.
+- Exploring 3D elements and interactive web components.
 
 ---
 
-## 📚 Currently Exploring
+# 📂 PROJECTS & AREAS OF INTEREST
 
-- Advanced C++ and software engineering.
-- Python application development.
-- JavaScript and modern web development.
+### Desktop Software
+Developing desktop applications with Python, focusing on graphical interfaces, productivity, application management, and usability.
+
+### Security & Encryption
+Exploring encryption techniques and implementing security-related features in software applications.
+
+### Productivity Applications
+Building tools that help users understand and manage their computer usage and daily activities.
+
+### Educational Programming Projects
+Creating practical C++ projects to apply programming fundamentals and object-oriented concepts.
+
+### Interactive Web Experiences
+Experimenting with modern web technologies, animations, and 3D interfaces.
+
+---
+
+# 📖 CURRENT LEARNING JOURNEY
+
+Technology is constantly evolving, and I believe development requires continuous learning.
+
+Currently, I'm expanding my knowledge in:
+
+- Advanced C++ and software engineering principles.
+- Python application architecture.
+- Modern JavaScript development.
 - React and Next.js.
 - Flutter and Dart.
 - Artificial Intelligence and Machine Learning.
-- UI/UX and interactive application design.
+- UI/UX design and interactive interfaces.
 
 ---
 
-## 🎬 Beyond Coding
+# 🎬 CONTENT CREATION & KNOWLEDGE SHARING
 
-I also enjoy creating educational programming content, explaining technical concepts, and documenting development processes.
+Besides software development, I have an interest in educational content creation, particularly programming and technology.
 
-I believe that understanding how something works is just as important as knowing how to use it.
+I enjoy explaining technical concepts, documenting development processes, and presenting programming topics in an accessible way.
 
----
+My content creation workflow also involves video editing, audio processing, and visual design using tools such as Adobe Premiere Pro, Photoshop, Illustrator, and Audacity.
 
-## 🌐 Connect With Me
-
-- **GitHub:** [@Zeyad-tech-dev](https://github.com/Zeyad-tech-dev)
-- **Instagram:** [@zeyad_adel_omar](https://www.instagram.com/zeyad_adel_omar/)
+I consider knowledge sharing an important part of learning because explaining a concept can help strengthen one's own understanding of it.
 
 ---
 
-<p align="center">
-  <i>Building projects, learning technologies, and improving one step at a time.</i>
-</p>
+# 📊 GITHUB STATISTICS
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zeyad-Adel-Omar&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Adel-Omar&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Zeyad-Adel-Omar&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+# 📬 CONTACT ME
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-za8398866%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:za8398866@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile! 👨‍💻
+
+**Keep Learning. Keep Building. Keep Creating.**
+
+</div>
